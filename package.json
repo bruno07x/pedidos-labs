@@ -1,0 +1,21 @@
+{
+  "name": "pedidos-labs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "dist/orders.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "@jest/globals": "29.7.0",
+    "jest": "29.7.0",
+    "ts-jest": "29.4.12",
+    "typescript": "5.9.3"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node"
+  }
+}
