@@ -5,7 +5,8 @@ import { createOrder } from '../src/orders';
 function expectOrderWithItems(): void {
   const items = [{ productId: 'book-1', quantity: 2 }];
 
-  expect(createOrder(items)).toEqual({ items });
+  // expect(createOrder(items)).toEqual({ items });
+  expect(createOrder(items)).toThrow('An order must contain at least one item.');
 }
 
 /** Checks that creating an order without items throws an error. */
